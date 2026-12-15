@@ -68,10 +68,11 @@ nav{display:flex;align-items:center;justify-content:space-between;gap:20px;min-h
 
 /* hero */
 .hero{position:relative;overflow:hidden;isolation:isolate;border-bottom:1px solid var(--line)}
-.hero-bg{position:absolute;inset:0;z-index:-1}
-.hero-bg img{width:100%;height:100%;object-fit:cover;object-position:78% 42%}
+.hero-bg{position:absolute;inset:0;z-index:-1;
+  background:url(./dragon-scales.webp) right top/560px auto repeat}
+.hero-bg img{display:none}
 .hero-bg::after{content:"";position:absolute;inset:0;background:
-  linear-gradient(90deg,rgba(2,4,3,.98) 0%,rgba(2,4,3,.95) 42%,rgba(2,4,3,.62) 68%,rgba(2,4,3,.28) 100%),
+  linear-gradient(90deg,rgba(2,4,3,.92) 0%,rgba(2,4,3,.86) 42%,rgba(2,4,3,.66) 68%,rgba(2,4,3,.42) 100%),
   linear-gradient(0deg,var(--bg) 0%,transparent 26%),
   linear-gradient(180deg,rgba(2,4,3,.55),transparent 30%)}
 .hero-inner{padding:96px 0 0}
@@ -229,8 +230,8 @@ p{margin:0 0 12px}
 
 /* closing + footer */
 .closing{padding:100px 0;position:relative;overflow:hidden;
-  background:linear-gradient(90deg,rgba(2,4,3,.97) 30%,rgba(2,4,3,.78) 70%,rgba(2,4,3,.55)),
-  url(./dragon-scales.webp) center 65%/cover no-repeat}
+  background:linear-gradient(90deg,rgba(2,4,3,.92) 0%,rgba(2,4,3,.84) 45%,rgba(2,4,3,.62) 100%),
+  url(./dragon-scales.webp) right center/560px auto repeat}
 .closing h2{font-size:clamp(2.4rem,5.6vw,4.2rem);max-width:14ch}
 .closing h2 span{color:var(--acid);display:block}
 .closing p{color:var(--muted);margin-top:20px;font-size:1.08rem}
@@ -272,9 +273,10 @@ footer{border-top:1px solid var(--line);background:var(--bg2);padding:44px 0 52p
   .navlinks a{min-height:48px;font-size:1rem}
   .nav-cta{margin:8px 0 0;justify-content:center}
   .hero-inner{padding-top:58px}
-  .hero-bg img{object-position:80% 35%}
+  .hero-bg{background-size:420px auto}
+  .closing{background-size:auto,420px auto}
   .hero-bg::after{background:
-    linear-gradient(90deg,rgba(2,4,3,.96),rgba(2,4,3,.82) 60%,rgba(2,4,3,.45)),
+    linear-gradient(90deg,rgba(2,4,3,.93),rgba(2,4,3,.84) 60%,rgba(2,4,3,.55)),
     linear-gradient(0deg,var(--bg),transparent 30%)}
   .verbs{grid-template-columns:repeat(3,1fr);margin-top:52px}
   .verbs div{border-bottom:1px solid rgba(57,66,60,.8);font-size:.68rem;padding:15px 4px}
@@ -299,7 +301,8 @@ footer{border-top:1px solid var(--line);background:var(--bg2);padding:44px 0 52p
   .cap{grid-template-columns:270px 1fr 40px}
   .agents{max-width:1120px}
   .faq{max-width:1000px}
-  .closing{padding:130px 0}
+  .closing{padding:130px 0;background-size:auto,640px auto}
+  .hero-bg{background-size:640px auto}
 }
 @media(min-width:3000px){
   :root{--max:1780px}
