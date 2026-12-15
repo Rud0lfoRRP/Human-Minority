@@ -2,15 +2,14 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="dark">
+<link rel="icon" type="image/png" sizes="256x256" href="./hm-mark.png">
 <title>Human Minority — Human ambition. Machine scale.</title>
 <meta name="description" content="Human Minority is a system for managing, coordinating, controlling and scaling AI agent work under human authority, across providers and domains.">
 <meta name="robots" content="index,follow">
-<meta name="color-scheme" content="dark">
 <meta name="theme-color" content="#020303">
-<!-- HM metallic mark favicon. -->
 <link rel="canonical" href="https://humanminority.com/">
-<link rel="icon" type="image/png" sizes="256x256" href="./hm-mark.png">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Human Minority">
 <meta property="og:title" content="Human Minority — Human ambition. Machine scale.">
@@ -22,137 +21,413 @@
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"SoftwareApplication","name":"Human Minority","url":"https://humanminority.com/","description":"Human Minority is a system for managing, coordinating, controlling and scaling AI agent work under human authority, across providers and domains. The full system is in active development and has not been publicly released.","isRelatedTo":{"@type":"SoftwareSourceCode","name":"Human Minority Verifier","codeRepository":"https://github.com/Rud0lfoRRP/Human-Minority-Verifier"}}
 </script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
-:root{--bg:#020303;--surface:#0a0c0b;--text:#e8e9e8;--muted:#abb2ae;--line:#343935;--accent:#baff00;--max:1120px}*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--text);font:16px/1.65 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}a{color:inherit;text-decoration:none}.skip-link{position:absolute;top:8px;left:8px;z-index:10;transform:translateY(-200%);padding:12px 16px;background:var(--accent);color:var(--bg)}.skip-link:focus{transform:translateY(0)}a:focus-visible{outline:2px solid var(--accent);outline-offset:5px}a:hover{color:var(--accent)}.wrap{width:min(var(--max),calc(100% - 64px));margin:auto}.eyebrow,.kicker{font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;font-weight:700;color:var(--accent)}header{border-bottom:1px solid var(--line);background:var(--bg)}nav{min-height:76px;display:flex;justify-content:space-between;align-items:center;gap:24px}.brand{display:inline-flex;align-items:center;flex-shrink:0}.brand-logo{display:block;width:clamp(230px,27vw,330px);max-width:100%;height:auto}.navlinks{display:flex;gap:26px;align-items:center;font-size:.86rem;color:var(--muted)}.hero{padding:100px 0 66px;position:relative;isolation:isolate;overflow:hidden;background:radial-gradient(ellipse at 80% 15%,#0d1608 0,transparent 45%)}.hero::before{content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;background-image:linear-gradient(90deg,#020303 9%,rgba(2,3,3,.99) 31%,rgba(2,3,3,.83) 48%,rgba(2,3,3,.28) 72%,rgba(2,3,3,.03) 100%),linear-gradient(0deg,#020303,transparent 23%),url("./dragon-scales.webp");background-position:center,center,right center;background-size:100% 100%,100% 100%,min(59vw,850px) auto;background-repeat:no-repeat}.hero>.wrap{position:relative;z-index:1}.hero .lead,.hero .sub{text-shadow:0 1px 12px rgba(0,0,0,.55)}.hero h1{font-size:clamp(3.2rem,7.6vw,6.7rem);line-height:.99;letter-spacing:-.065em;margin:24px 0 28px;font-weight:760;max-width:1000px}.hero h1 span{display:block;color:var(--accent)}.lead{font-size:clamp(1.12rem,2vw,1.4rem);color:var(--text);max-width:790px;line-height:1.55;margin:0 0 18px}.sub{color:var(--muted);max-width:735px;margin:0;font-size:1.04rem}.actions{display:flex;gap:12px;align-items:center;flex-wrap:wrap;margin:32px 0 0}.btn{padding:12px 19px;border:1px solid var(--line);font-size:.92rem;font-weight:700;display:inline-block;border-radius:5px}.btn.primary{background:var(--accent);color:var(--bg);border-color:var(--accent)}.btn.primary:hover{background:#d6ff66;color:var(--bg)}.status{font-size:.8rem;color:var(--muted);display:flex;align-items:center;gap:8px;margin-top:24px}.dot{width:7px;height:7px;border:1px solid var(--accent);border-radius:50%;display:inline-block}.verbs{display:grid;grid-template-columns:repeat(5,1fr);border-block:1px solid var(--line);margin-top:56px}.verbs div{padding:17px 9px;color:var(--muted);font-size:clamp(.6rem,1.5vw,.85rem);font-weight:750;letter-spacing:.09em;text-align:center;border-right:1px solid var(--line)}.verbs div:last-child{border-right:0}.verbs div:first-child{color:var(--accent)}section.content{padding:78px 0;border-bottom:1px solid var(--line)}.section-head{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:end;margin-bottom:40px}h2{font-size:clamp(2rem,4.7vw,3.6rem);line-height:1.09;letter-spacing:-.045em;margin:11px 0 0;font-weight:720}h3{margin:0 0 9px;font-size:1.17rem;letter-spacing:-.02em}p{margin:0 0 12px}.section-head p,.muted{color:var(--muted)}.section-head p{margin:0}.capabilities{border-top:1px solid var(--line)}.cap{display:grid;grid-template-columns:55px 190px 1fr;gap:20px;align-items:baseline;border-bottom:1px solid var(--line);padding:24px 0}.cap .num{color:var(--accent);font-size:.78rem;font-variant-numeric:tabular-nums}.cap h3{margin:0;font-size:1.35rem}.cap p{margin:0;color:var(--muted)}.system{margin:0;background:#070908;border:1px solid var(--line);padding:32px;display:grid;gap:20px;text-align:center}.node{border:1px solid var(--line);background:var(--surface);padding:16px;max-width:420px;width:100%;justify-self:center}.node b{display:block;letter-spacing:.03em}.node small{color:var(--muted);display:block}.node.core{border-color:var(--accent);color:var(--accent)}.connector{height:22px;width:1px;background:#536a24;justify-self:center;position:relative}.connector:after{content:"";width:5px;height:5px;border-right:1px solid var(--accent);border-bottom:1px solid var(--accent);transform:rotate(45deg);position:absolute;bottom:0;left:-2px}.agents{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}.agents .node{font-size:.92rem;padding:12px 6px}.system-note{font-size:.76rem;color:var(--muted);margin:0}.loop{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:var(--line);border:1px solid var(--line);margin-top:24px}.loop article{background:var(--bg);padding:20px}.loop .num{color:var(--accent);font-size:.75rem;display:block;margin-bottom:10px}.loop p{color:var(--muted);font-size:.9rem;margin:0}.principles{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--line);border:1px solid var(--line)}.principles article{background:var(--surface);padding:27px}.principles h3{font-size:1.4rem}.principles span{color:var(--accent)}.principles p{font-size:.93rem;color:var(--muted);margin:0}.domains{display:grid;grid-template-columns:repeat(3,1fr);gap:28px}.domains article{border-top:1px solid var(--line);padding-top:19px}.domains p{color:var(--muted);font-size:.95rem}.release{display:grid;grid-template-columns:1fr 1fr;gap:22px}.release article{border:1px solid var(--line);padding:26px;background:var(--surface)}.release article:first-child{border-top:2px solid var(--accent)}.release h3{margin:14px 0}.release p{color:var(--muted)}.release a:not(.btn){color:var(--accent);font-weight:650}.closing{padding:74px 0}.closing h2{max-width:760px}.closing p{color:var(--muted);margin-top:16px}.closing .kicker{margin-bottom:12px}footer{border-top:1px solid var(--line);padding:28px 0 40px;font-size:.8rem;color:var(--muted)}footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:15px}@media(max-width:760px){.wrap{width:calc(100% - 36px)}.navlinks{gap:15px}nav.wrap{flex-direction:column;align-items:flex-start;justify-content:center;gap:12px;padding-block:16px}.navlinks{flex-wrap:wrap;gap:8px 18px}.navlinks a{display:inline-flex;align-items:center;min-height:32px}.hero{padding:64px 0 44px}.hero::before{background-image:linear-gradient(90deg,rgba(2,3,3,.96),rgba(2,3,3,.85) 62%,rgba(2,3,3,.65)),linear-gradient(0deg,#020303,transparent 52%),url("./dragon-scales.webp");background-position:center,center,right top;background-size:100% 100%,100% 100%,min(76vw,430px) auto}.hero h1{font-size:clamp(2.45rem,11vw,5rem);overflow-wrap:break-word}.brand-logo{width:min(280px,78vw)}.verbs{margin-top:38px;grid-template-columns:repeat(3,minmax(0,1fr));border-block:0;gap:1px;background:var(--line);border:1px solid var(--line)}.verbs div{border:0;background:var(--bg);padding:12px 6px;font-size:.7rem;letter-spacing:.06em}.verbs div:nth-child(4),.verbs div:nth-child(5){grid-column:auto}section.content{padding:52px 0}.section-head{grid-template-columns:1fr;gap:16px;margin-bottom:28px}.cap{grid-template-columns:32px 1fr;gap:6px 12px;padding:19px 0}.cap p{grid-column:2}.system{padding:19px 12px}.agents{grid-template-columns:repeat(2,1fr)}.loop{grid-template-columns:repeat(2,1fr)}.principles,.domains,.release{grid-template-columns:1fr}.domains{gap:16px}.closing{padding:50px 0}}@media(max-width:420px){.verbs{grid-template-columns:repeat(2,minmax(0,1fr))}.verbs div:last-child{grid-column:1/-1}.loop{grid-template-columns:1fr}.status .dot{flex-shrink:0}.footer-links{overflow-wrap:anywhere}}@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
-
-/* Desktop adaptive composition — Mobile rules unchanged. */
-@media (min-width: 1100px) {
-  :root { --max: clamp(1120px, 72vw, 2240px); }
-  .wrap { width: min(var(--max), calc(100% - 96px)); }
-  nav { min-height: clamp(76px, 4.3vw, 120px); }
-  .brand-logo { width: clamp(300px, 15vw, 470px); }
-  .navlinks { gap: clamp(26px, 1.8vw, 60px); font-size: .92rem; }
-  .hero { padding: clamp(94px, 5vw, 170px) 0 clamp(66px, 3.6vw, 110px); }
-  .hero::before {
-    background-image: linear-gradient(90deg, #020303 5%, rgba(2,3,3,.99) 24%, rgba(2,3,3,.94) 41%, rgba(2,3,3,.58) 57%, rgba(2,3,3,.12) 79%, rgba(2,3,3,.05) 100%), linear-gradient(0deg,#020303,transparent 23%), url("./dragon-scales.webp");
-    background-position: center, center, right max(0px, calc((100vw - var(--max)) / 2 - 230px)) center;
-    background-size: 100% 100%, 100% 100%, clamp(850px, 49vw, 1680px) auto;
-  }
-  .hero h1 { font-size: clamp(4.7rem, 5.3vw, 6.7rem); max-width: 66%; }
-  .hero .lead { max-width: min(57%, 38em); }
-  .hero .sub { max-width: min(54%, 42em); }
-  .actions { margin-top: 1.8rem; }
-  .btn { padding: .7rem 1.15rem; }
-  .verbs { margin-top: clamp(56px, 3vw, 100px); }
-  .verbs div { padding: 1rem .5rem; }
-  section.content { padding: clamp(78px, 4.3vw, 140px) 0; }
-  .section-head { gap: clamp(48px, 4vw, 110px); margin-bottom: 2rem; }
-  .section-head p { max-width: 55ch; }
-  .cap { grid-template-columns: 3.5rem minmax(190px, 17%) 1fr; gap: 1.25rem; padding: 1.35rem 0; }
-  .cap p { max-width: 90ch; }
-  .system { padding: 1.6rem; }
-  .node { max-width: 26rem; }
-  .agents { gap: .75rem; }
-  .principles article, .release article { padding: 1.6rem; }
-  .loop article { padding: 1.2rem; }
-  .closing h2 { max-width: 24ch; }
+:root{
+  --bg:#020403; --bg2:#060907; --surface:#0a0d0b; --surface2:#0e120f;
+  --text:#eceeec; --muted:#a7afa9; --faint:#7c857e;
+  --line:#262d28; --line2:#39423c;
+  --acid:#baff00; --acid-dim:#8fce00; --acid-ink:#101a00;
+  --silver:#c9cfcb;
+  --max:1180px; --radius:14px;
 }
-@media (min-width: 1440px) {
-  html { font-size: clamp(16px, calc(12px + .35vw), 23px); }
-  body { font-size: 1rem; }
-}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--text);
+  font:16px/1.65 "Manrope",system-ui,-apple-system,"Segoe UI",sans-serif;
+  -webkit-font-smoothing:antialiased;
+  padding-bottom:max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px));}
+a{color:inherit;text-decoration:none}
+a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px solid var(--acid);outline-offset:3px}
+::selection{background:var(--acid);color:var(--acid-ink)}
+.wrap{width:min(var(--max),calc(100% - 48px));margin-inline:auto}
+.mono{font-family:"IBM Plex Mono",ui-monospace,monospace}
 
+
+/* header */
+header{position:sticky;top:0;z-index:50;background:rgba(2,4,3,.86);
+  backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);
+  border-bottom:1px solid var(--line)}
+nav{display:flex;align-items:center;justify-content:space-between;gap:20px;min-height:84px}
+.brand{display:flex;align-items:center;gap:12px;min-height:44px}
+.brand-mark{flex:none;display:grid;place-items:center}
+.brand-mark img{display:block;height:60px;width:auto}
+.brand-name{font-weight:800;letter-spacing:.16em;font-size:.95rem;line-height:1.15}
+.brand-name small{display:block;font-weight:600;letter-spacing:.3em;font-size:.58rem;color:var(--acid)}
+.navlinks{display:flex;align-items:center;gap:6px}
+.navlinks a{padding:10px 12px;min-height:40px;display:inline-flex;align-items:center;
+  font-size:.9rem;font-weight:600;color:var(--muted);border-radius:8px}
+.navlinks a:hover{color:var(--text);background:var(--surface2)}
+.nav-cta{background:var(--acid);color:var(--acid-ink)!important;font-weight:800!important;
+  padding:10px 18px!important;border-radius:9px;margin-left:8px}
+.nav-cta:hover{background:#d2ff4d!important}
+.menu-btn{display:none;background:var(--surface);border:1px solid var(--line2);color:var(--text);
+  border-radius:9px;min-width:44px;min-height:44px;font-size:1.1rem;cursor:pointer}
+
+/* hero */
+.hero{position:relative;overflow:hidden;isolation:isolate;border-bottom:1px solid var(--line)}
+.hero-bg{position:absolute;inset:0;z-index:-1}
+.hero-bg img{width:100%;height:100%;object-fit:cover;object-position:78% 42%}
+.hero-bg::after{content:"";position:absolute;inset:0;background:
+  linear-gradient(90deg,rgba(2,4,3,.98) 0%,rgba(2,4,3,.95) 42%,rgba(2,4,3,.62) 68%,rgba(2,4,3,.28) 100%),
+  linear-gradient(0deg,var(--bg) 0%,transparent 26%),
+  linear-gradient(180deg,rgba(2,4,3,.55),transparent 30%)}
+.hero-inner{padding:96px 0 0}
+.eyebrow{display:inline-flex;align-items:center;gap:10px;font-family:"IBM Plex Mono",monospace;
+  font-size:.72rem;letter-spacing:.16em;text-transform:uppercase;color:var(--acid);
+  border:1px solid #33451a;background:rgba(13,20,3,.72);padding:7px 13px;border-radius:999px}
+.eyebrow .dot{width:7px;height:7px;border-radius:50%;background:var(--acid);
+  box-shadow:0 0 10px var(--acid);animation:pulse 2.4s infinite}
+@keyframes pulse{0%,100%{opacity:1}50%{opacity:.35}}
+h1{font-size:clamp(2.9rem,7.2vw,5.6rem);line-height:.99;letter-spacing:-.035em;
+  font-weight:800;margin:26px 0 24px;max-width:15ch}
+h1 .acid{color:var(--acid);display:block}
+.lead{font-size:clamp(1.12rem,2vw,1.38rem);line-height:1.5;font-weight:600;max-width:36em;margin:0 0 14px}
+.sub{color:var(--muted);max-width:38em;margin:0;font-size:1.02rem}
+.actions{display:flex;flex-wrap:wrap;gap:12px;margin:34px 0 0}
+.btn{display:inline-flex;align-items:center;gap:9px;min-height:50px;padding:13px 24px;
+  border-radius:10px;border:1px solid var(--line2);font-weight:700;font-size:.96rem;
+  background:rgba(10,13,11,.75);transition:border-color .15s,background .15s}
+.btn:hover{border-color:var(--acid-dim)}
+.btn.primary{background:var(--acid);border-color:var(--acid);color:var(--acid-ink);font-weight:800}
+.btn.primary:hover{background:#d2ff4d}
+.status-line{display:flex;align-items:center;gap:9px;margin-top:22px;color:var(--muted);
+  font-size:.86rem;font-weight:600}
+.status-line .dot{width:8px;height:8px;border-radius:50%;border:2px solid var(--acid);flex:none}
+.verbs{display:grid;grid-template-columns:repeat(5,1fr);margin-top:72px;
+  border-top:1px solid rgba(57,66,60,.8);background:rgba(2,4,3,.72);backdrop-filter:blur(8px)}
+.verbs div{padding:18px 10px;text-align:center;font-family:"IBM Plex Mono",monospace;
+  font-size:.78rem;letter-spacing:.22em;color:var(--muted);border-right:1px solid rgba(57,66,60,.8)}
+.verbs div:last-child{border-right:0}
+.verbs div:first-child{color:var(--acid)}
+
+/* programs strip */
+.programs{border-bottom:1px solid var(--line);background:var(--bg2)}
+.programs .wrap{display:flex;align-items:center;gap:18px 44px;flex-wrap:wrap;padding:26px 0}
+.programs .label{font-family:"IBM Plex Mono",monospace;font-size:.68rem;letter-spacing:.18em;
+  text-transform:uppercase;color:var(--faint)}
+.program-names{display:flex;flex-wrap:wrap;gap:14px 44px;align-items:center}
+.program-names span{font-weight:800;font-size:1.02rem;color:var(--silver);letter-spacing:.01em;white-space:nowrap}
+.program-names span i{font-style:normal;color:var(--acid);margin-right:10px;font-size:.8rem}
+.programs-note{color:var(--faint);font-size:.78rem}
+
+/* sections */
+section.content{padding:88px 0;border-bottom:1px solid var(--line)}
+.kicker{font-family:"IBM Plex Mono",monospace;font-size:.72rem;letter-spacing:.18em;
+  text-transform:uppercase;color:var(--acid);font-weight:600}
+h2{font-size:clamp(2rem,4.4vw,3.3rem);line-height:1.06;letter-spacing:-.03em;
+  font-weight:800;margin:14px 0 0;max-width:17ch}
+.section-head{display:grid;grid-template-columns:1.15fr .85fr;gap:36px 64px;align-items:end;margin-bottom:48px}
+.section-head p{color:var(--muted);margin:0;font-size:1.03rem;max-width:46ch}
+h3{margin:0 0 8px;font-size:1.16rem;letter-spacing:-.01em}
+p{margin:0 0 12px}
+
+/* capabilities */
+.caps{border-top:1px solid var(--line)}
+.cap{display:grid;grid-template-columns:64px 210px 1fr 34px;gap:20px;align-items:baseline;
+  padding:26px 8px;border-bottom:1px solid var(--line);cursor:pointer;background:none;border-left:0;border-right:0;border-top:0;
+  width:100%;text-align:left;color:inherit;font:inherit;min-height:44px}
+.cap:hover{background:var(--surface)}
+.cap .num{font-family:"IBM Plex Mono",monospace;color:var(--acid);font-size:.82rem}
+.cap h3{font-size:1.42rem;margin:0}
+.cap p{color:var(--muted);margin:0;max-width:62ch}
+.cap .arrow{color:var(--faint);font-size:1.15rem;transition:transform .2s,color .2s;justify-self:end}
+.cap[aria-expanded="true"] .arrow{transform:rotate(45deg);color:var(--acid)}
+.cap-detail{display:none;padding:0 8px 28px 92px;color:var(--muted);max-width:78ch}
+.cap-detail.open{display:block}
+.cap-detail ul{margin:0;padding:0;list-style:none;display:grid;gap:8px}
+.cap-detail li{padding-left:22px;position:relative}
+.cap-detail li::before{content:"—";position:absolute;left:0;color:var(--acid)}
+
+/* operating model */
+.model{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);
+  padding:38px 34px;text-align:center}
+.node{border:1px solid var(--line2);background:var(--bg2);border-radius:10px;
+  padding:16px 20px;max-width:440px;margin-inline:auto;width:100%}
+.node b{display:block;letter-spacing:.14em;font-size:.92rem}
+.node small{color:var(--muted);display:block;margin-top:3px}
+.node.core{border-color:var(--acid-dim);background:#0d1403}
+.node.core b{color:var(--acid)}
+.connector{width:1px;height:30px;background:var(--line2);margin:0 auto;position:relative}
+.connector::after{content:"";position:absolute;bottom:0;left:-3.5px;width:7px;height:7px;
+  border-right:1.5px solid var(--acid);border-bottom:1.5px solid var(--acid);transform:rotate(45deg)}
+.agents{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;max-width:860px;margin-inline:auto}
+.agents .node{padding:13px 8px;font-size:.9rem}
+.model-note{color:var(--faint);font-size:.82rem;margin:24px 0 0}
+.loop{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:var(--line);
+  border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;margin-top:22px}
+.loop article{background:var(--bg2);padding:24px}
+.loop .num{font-family:"IBM Plex Mono",monospace;color:var(--acid);font-size:.78rem;display:block;margin-bottom:12px}
+.loop p{color:var(--muted);font-size:.93rem;margin:0}
+
+/* principles */
+.principles{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--line);
+  border:1px solid var(--line);border-radius:var(--radius);overflow:hidden}
+.principles article{background:var(--surface);padding:32px 28px}
+.principles h3{font-size:1.45rem;line-height:1.25}
+.principles h3 span{color:var(--acid)}
+.principles p{color:var(--muted);font-size:.95rem;margin:0}
+
+/* applications */
+.domains{display:grid;grid-template-columns:repeat(3,1fr);gap:34px}
+.domains article{border-top:2px solid var(--line2);padding-top:22px}
+.domains article:first-child{border-top-color:var(--acid)}
+.domains .tag{font-family:"IBM Plex Mono",monospace;font-size:.68rem;letter-spacing:.16em;
+  text-transform:uppercase;color:var(--acid);display:block;margin-bottom:10px}
+.domains p{color:var(--muted);font-size:.95rem;margin:0}
+.fine-note{color:var(--faint);font-size:.84rem;margin-top:30px}
+
+/* status */
+.release{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.release article{border:1px solid var(--line);border-radius:var(--radius);
+  background:var(--surface);padding:32px}
+.release article.live{border-top:3px solid var(--acid)}
+.release article.dev{border-top:3px solid var(--line2)}
+.badge{display:inline-block;font-family:"IBM Plex Mono",monospace;font-size:.68rem;
+  letter-spacing:.14em;text-transform:uppercase;padding:6px 11px;border-radius:999px;
+  border:1px solid #33451a;color:var(--acid);background:#0d1403}
+.badge.grey{border-color:var(--line2);color:var(--muted);background:var(--bg2)}
+.release h3{font-size:1.5rem;margin:18px 0 10px}
+.release p{color:var(--muted)}
+.release .meta{font-family:"IBM Plex Mono",monospace;font-size:.78rem;color:var(--faint)}
+.card-links{display:flex;flex-wrap:wrap;gap:10px;margin-top:20px}
+.card-links a{display:inline-flex;align-items:center;min-height:44px;padding:10px 17px;
+  border:1px solid var(--line2);border-radius:9px;font-weight:700;font-size:.9rem}
+.card-links a:hover{border-color:var(--acid-dim);color:var(--acid)}
+
+/* founder / contact */
+.contact-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:20px}
+.founder{border:1px solid var(--line);border-radius:var(--radius);background:var(--surface);padding:34px}
+.founder .role{font-family:"IBM Plex Mono",monospace;font-size:.7rem;letter-spacing:.18em;
+  text-transform:uppercase;color:var(--acid)}
+.founder h3{font-size:1.9rem;margin:12px 0 6px;letter-spacing:-.02em}
+.founder .loc{color:var(--muted);font-weight:600;margin:0 0 18px}
+.founder p{color:var(--muted);max-width:52ch}
+.contact-card{border:1px solid #33451a;border-radius:var(--radius);background:#0a1002;padding:34px;
+  display:flex;flex-direction:column}
+.contact-card h3{font-size:1.45rem}
+.contact-card p{color:var(--muted)}
+.email-row{display:flex;flex-wrap:wrap;gap:10px;margin-top:auto;padding-top:22px}
+.email-link{display:inline-flex;align-items:center;min-height:50px;padding:12px 20px;border-radius:10px;
+  background:var(--acid);color:var(--acid-ink);font-weight:800;word-break:break-all}
+.email-link:hover{background:#d2ff4d}
+.copy-btn,.linkedin-link{display:inline-flex;align-items:center;min-height:50px;padding:12px 18px;border-radius:10px;border:1px solid var(--line2);
+  background:transparent;color:var(--text);font:inherit;font-weight:700;cursor:pointer}
+.copy-btn:hover,.linkedin-link:hover{border-color:var(--acid-dim);color:var(--acid)}
+
+/* faq */
+.faq{border-top:1px solid var(--line);max-width:860px}
+.faq details{border-bottom:1px solid var(--line)}
+.faq summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:20px;
+  align-items:center;padding:22px 4px;font-weight:700;font-size:1.05rem;min-height:44px}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";color:var(--acid);font-size:1.4rem;font-weight:500;flex:none}
+.faq details[open] summary::after{content:"–"}
+.faq details p{color:var(--muted);padding:0 4px 24px;margin:0;max-width:68ch}
+
+/* closing + footer */
+.closing{padding:100px 0;position:relative;overflow:hidden;
+  background:linear-gradient(90deg,rgba(2,4,3,.97) 30%,rgba(2,4,3,.78) 70%,rgba(2,4,3,.55)),
+  url(./dragon-scales.webp) center 65%/cover no-repeat}
+.closing h2{font-size:clamp(2.4rem,5.6vw,4.2rem);max-width:14ch}
+.closing h2 span{color:var(--acid);display:block}
+.closing p{color:var(--muted);margin-top:20px;font-size:1.08rem}
+footer{border-top:1px solid var(--line);background:var(--bg2);padding:44px 0 52px}
+.foot-grid{display:flex;justify-content:space-between;flex-wrap:wrap;gap:26px 48px}
+.foot-brand{max-width:320px}
+.foot-brand p{color:var(--faint);font-size:.88rem;margin-top:12px}
+.foot-col h4{font-family:"IBM Plex Mono",monospace;font-size:.68rem;letter-spacing:.18em;
+  text-transform:uppercase;color:var(--faint);margin:0 0 14px;font-weight:600}
+.foot-col a{display:flex;align-items:center;min-height:38px;color:var(--muted);font-weight:600;font-size:.94rem}
+.foot-col a:hover{color:var(--acid)}
+.foot-col span{display:flex;align-items:center;min-height:38px;color:var(--muted);font-size:.94rem}
+.foot-bottom{margin-top:40px;padding-top:22px;border-top:1px solid var(--line);
+  display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px 30px;
+  color:var(--faint);font-size:.84rem}
+
+/* reveal */
+.reveal{opacity:1;transform:none}
+
+@media(max-width:900px){
+  .section-head{grid-template-columns:1fr;gap:18px}
+  .contact-grid,.release{grid-template-columns:1fr}
+  .principles,.domains{grid-template-columns:1fr}
+  .loop{grid-template-columns:1fr 1fr}
+  .agents{grid-template-columns:1fr 1fr}
+  .cap{grid-template-columns:40px 1fr 30px}
+  .cap p{grid-column:2}
+  .cap-detail{padding-left:68px}
+}
+@media(max-width:720px){
+  nav{min-height:72px}
+  .brand-mark img{height:50px}
+  h1{font-size:clamp(2.45rem,10.6vw,3.4rem)}
+  .wrap{width:calc(100% - 36px)}
+  .menu-btn{display:grid;place-items:center}
+  .navlinks{display:none;position:absolute;top:72px;left:0;right:0;flex-direction:column;
+    align-items:stretch;background:rgba(4,7,5,.98);border-bottom:1px solid var(--line);padding:12px 18px 18px}
+  .navlinks.open{display:flex}
+  .navlinks a{min-height:48px;font-size:1rem}
+  .nav-cta{margin:8px 0 0;justify-content:center}
+  .hero-inner{padding-top:58px}
+  .hero-bg img{object-position:80% 35%}
+  .hero-bg::after{background:
+    linear-gradient(90deg,rgba(2,4,3,.96),rgba(2,4,3,.82) 60%,rgba(2,4,3,.45)),
+    linear-gradient(0deg,var(--bg),transparent 30%)}
+  .verbs{grid-template-columns:repeat(3,1fr);margin-top:52px}
+  .verbs div{border-bottom:1px solid rgba(57,66,60,.8);font-size:.68rem;padding:15px 4px}
+  .verbs div:nth-child(3){border-right:0}
+  .verbs div:nth-child(4),.verbs div:nth-child(5){border-bottom:0}
+  section.content{padding:60px 0}
+  .loop{grid-template-columns:1fr}
+  .founder,.contact-card,.release article{padding:26px 22px}
+  .model{padding:28px 16px}
+  .closing{padding:70px 0}
+  .actions .btn{flex:1;justify-content:center}
+  .program-names span{white-space:normal}
+}
+@media(min-width:2000px){
+  :root{--max:1620px}
+  body{font-size:17.5px}
+  h1{font-size:clamp(6rem,4.4vw,7.6rem)}
+  .lead{max-width:44em}
+  .sub{max-width:46em}
+  .hero-inner{padding-top:120px}
+  section.content{padding:108px 0}
+  .cap{grid-template-columns:72px 270px 1fr 40px}
+  .agents{max-width:1120px}
+  .faq{max-width:1000px}
+  .closing{padding:130px 0}
+}
+@media(min-width:3000px){
+  :root{--max:1780px}
+}
+@media(prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  .reveal{opacity:1;transform:none;transition:none}
+  .eyebrow .dot{animation:none}
+}
 </style>
 </head>
 <body>
-<a class="skip-link" href="#top">Skip to main content</a>
+
+
 <header>
-  <nav class="wrap" aria-label="Main navigation">
-    <a class="brand" href="#top" aria-label="Human Minority — back to top"><img class="brand-logo" src="./human-minority-wordmark.webp" width="673" height="182" alt="Human Minority"></a>
-    <div class="navlinks">
-      <a href="#system">The system</a>
-      <a href="#principles">Principles</a>
-      <a href="#status">Status</a>
-      <a href="https://github.com/Rud0lfoRRP/Human-Minority">GitHub ↗</a>
-    </div>
-  </nav>
+  <div class="wrap">
+    <nav aria-label="Main">
+      <a class="brand" href="#top" aria-label="Human Minority — back to top">
+        <span class="brand-mark" aria-hidden="true"><img src="./hm-mark.png" alt=""></span>
+        <span class="brand-name">HUMAN<small>MINORITY</small></span>
+      </a>
+      <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="navLinks" aria-label="Open menu">☰</button>
+      <div class="navlinks" id="navLinks">
+        <a href="#system">System</a>
+        <a href="#model">Operating model</a>
+        <a href="#principles">Principles</a>
+        <a href="#status">Status</a>
+        <a href="#contact">Contact</a>
+        <a class="nav-cta" href="mailto:yevhenii@humanminority.com">Talk to the founder</a>
+      </div>
+    </nav>
+  </div>
 </header>
 
-<main id="top" tabindex="-1">
+<main id="top">
 
   <!-- HERO -->
   <section class="hero">
-    <div class="wrap">
-      <div class="eyebrow">Human-led AI workforce management</div>
-      <h1>Human ambition.<span>Machine scale.</span></h1>
+    <div class="hero-bg" aria-hidden="true">
+      <img src="./dragon-scales.webp" alt="">
+    </div>
+    <div class="wrap hero-inner">
+      <span class="eyebrow"><span class="dot"></span>Human-led AI workforce management</span>
+      <h1>Human ambition.<span class="acid">Machine scale.</span></h1>
       <p class="lead">Human Minority is a system for managing, coordinating, controlling and scaling AI agent work under human authority.</p>
-      <p class="sub">Build and operate teams of AI agents across providers and domains. Expand the amount of work one person can direct without losing control over decisions, actions or outcomes.</p>
+      <p class="sub">Build and operate teams of AI agents across providers and domains. Expand the amount of work one person can direct — without losing control over decisions, actions or outcomes.</p>
       <div class="actions">
         <a class="btn primary" href="#system">Explore the system</a>
         <a class="btn" href="#status">Development status</a>
       </div>
-      <div class="status"><span class="dot"></span>In development · Full system not yet publicly released</div>
+      <div class="status-line"><span class="dot"></span>In development · Full system not yet publicly released</div>
       <div class="verbs" aria-label="Five capabilities">
-        <div>MANAGE</div>
-        <div>COORDINATE</div>
-        <div>CONTROL</div>
-        <div>VERIFY</div>
-        <div>SCALE</div>
+        <div>MANAGE</div><div>COORDINATE</div><div>CONTROL</div><div>VERIFY</div><div>SCALE</div>
       </div>
     </div>
   </section>
 
-  <!-- THE SYSTEM -->
+  <!-- STARTUP PROGRAMS -->
+  <div class="programs" aria-label="Startup programs">
+    <div class="wrap">
+      <span class="label">Startup programs</span>
+      <div class="program-names">
+        <span><i>◆</i>Google for Startups</span>
+        <span><i>◆</i>AWS for Startups (Kiro Startup Credits)</span>
+        <span><i>◆</i>MongoDB for Startups</span>
+      </div>
+      <span class="programs-note">Program participation only — not a partnership or investment.</span>
+    </div>
+  </div>
+
+
+  <!-- SYSTEM -->
   <section class="content" id="system">
     <div class="wrap">
-      <div class="section-head">
+      <div class="section-head reveal">
         <div>
           <div class="kicker">01 / The system</div>
-          <h2>From individual agents<br>to a managed workforce.</h2>
+          <h2>From individual agents to a managed workforce.</h2>
         </div>
-        <p>More agents do not automatically mean more useful work. Human Minority turns individual capabilities into organised execution: clear responsibilities, coordinated tasks and results that can be evaluated.</p>
+        <p>More agents do not automatically mean more useful work. Human Minority turns individual capabilities into organised execution: clear responsibilities, coordinated tasks and results that can be evaluated. Tap a capability to see what it covers.</p>
       </div>
-      <div class="capabilities">
-        <article class="cap">
-          <span class="num">01</span>
-          <h3>Manage</h3>
-          <p>Define goals, priorities, roles and responsibilities. Organise work around human objectives.</p>
-        </article>
-        <article class="cap">
-          <span class="num">02</span>
-          <h3>Coordinate</h3>
-          <p>Assign work, manage dependencies and run multi-agent workflows.</p>
-        </article>
-        <article class="cap">
-          <span class="num">03</span>
-          <h3>Control</h3>
-          <p>Enforce permissions, execution boundaries, budgets and resource limits.</p>
-        </article>
-        <article class="cap">
-          <span class="num">04</span>
-          <h3>Verify</h3>
-          <p>Separate production from acceptance. Require evidence and independent checks.</p>
-        </article>
-        <article class="cap">
-          <span class="num">05</span>
-          <h3>Scale</h3>
-          <p>Increase the volume and diversity of work one person can direct.</p>
-        </article>
+      <div class="caps reveal" id="caps">
+        <button class="cap" aria-expanded="false"><span class="num">01</span><h3>Manage</h3><p>Define goals, priorities, roles and responsibilities. Organise work around human objectives.</p><span class="arrow">+</span></button>
+        <div class="cap-detail"><ul>
+          <li>Goals and priorities set by the human, not inferred by the agent</li>
+          <li>Named roles with explicit responsibilities per agent</li>
+          <li>Work organised as a managed team, not a pile of prompts</li>
+        </ul></div>
+        <button class="cap" aria-expanded="false"><span class="num">02</span><h3>Coordinate</h3><p>Assign work, manage dependencies and run multi-agent workflows.</p><span class="arrow">+</span></button>
+        <div class="cap-detail"><ul>
+          <li>Task assignment across providers and models</li>
+          <li>Dependencies between agents made explicit</li>
+          <li>Parallel work without losing track of who owns what</li>
+        </ul></div>
+        <button class="cap" aria-expanded="false"><span class="num">03</span><h3>Control</h3><p>Enforce permissions, execution boundaries, budgets and resource limits.</p><span class="arrow">+</span></button>
+        <div class="cap-detail"><ul>
+          <li>Bounded permissions per role — capability is not permission</li>
+          <li>Budgets and resource limits enforced by the system</li>
+          <li>A human veto that actually stops dependent work</li>
+        </ul></div>
+        <button class="cap" aria-expanded="false"><span class="num">04</span><h3>Verify</h3><p>Separate production from acceptance. Require evidence and independent checks.</p><span class="arrow">+</span></button>
+        <div class="cap-detail"><ul>
+          <li>The agent that produced the work does not accept it</li>
+          <li>Claims checked against evidence, not against the agent’s report</li>
+          <li>The public Verifier is one working component of this today</li>
+        </ul></div>
+        <button class="cap" aria-expanded="false"><span class="num">05</span><h3>Scale</h3><p>Increase the volume and diversity of work one person can direct.</p><span class="arrow">+</span></button>
+        <div class="cap-detail"><ul>
+          <li>More agents under the same authority structure</li>
+          <li>New domains without rebuilding the control model</li>
+          <li>Growth in capacity, not in unmanaged risk</li>
+        </ul></div>
       </div>
     </div>
   </section>
 
+
   <!-- OPERATING MODEL -->
-  <section class="content" id="how">
+  <section class="content" id="model">
     <div class="wrap">
-      <div class="section-head">
+      <div class="section-head reveal">
         <div>
           <div class="kicker">02 / Operating model</div>
-          <h2>You set the direction.<br>The system organises work.</h2>
+          <h2>You set the direction. The system organises work.</h2>
         </div>
-        <p>Human Minority is designed as the management layer for the entire workflow. The human defines goals and authority boundaries. The system organises execution and prepares results for human decision.</p>
+        <p>Human Minority is designed as the management system for the entire workflow. The human defines goals and authority boundaries. The system organises execution and prepares results for human decision.</p>
       </div>
-      <figure class="system" aria-labelledby="operating-model-caption">
+      <figure class="model reveal" style="margin:0" aria-labelledby="model-caption">
         <div class="node"><b>HUMAN</b><small>Goals · priorities · authority</small></div>
         <div class="connector" aria-hidden="true"></div>
         <div class="node core"><b>HUMAN MINORITY</b><small>Management · coordination · control · verification</small></div>
@@ -163,29 +438,13 @@
           <div class="node"><b>AI agent</b><small>Role / task C</small></div>
           <div class="node"><b>AI agent</b><small>Role / task N</small></div>
         </div>
-        <figcaption class="system-note" id="operating-model-caption">Conceptual model of the intended system, not a live product interface.</figcaption>
+        <figcaption class="model-note" id="model-caption">Conceptual model of the intended system, not a live product interface.</figcaption>
       </figure>
-      <div class="loop">
-        <article>
-          <span class="num">01</span>
-          <h3>Direct</h3>
-          <p>Set the outcome, priorities and boundaries.</p>
-        </article>
-        <article>
-          <span class="num">02</span>
-          <h3>Execute</h3>
-          <p>Agents work within their assigned responsibilities and resources.</p>
-        </article>
-        <article>
-          <span class="num">03</span>
-          <h3>Verify</h3>
-          <p>Assess the results independently against the required evidence.</p>
-        </article>
-        <article>
-          <span class="num">04</span>
-          <h3>Decide</h3>
-          <p>Review results, unresolved risks and decisions that require human authority.</p>
-        </article>
+      <div class="loop reveal">
+        <article><span class="num">01</span><h3>Direct</h3><p>Set the outcome, priorities and boundaries.</p></article>
+        <article><span class="num">02</span><h3>Execute</h3><p>Agents work within their assigned responsibilities and resources.</p></article>
+        <article><span class="num">03</span><h3>Verify</h3><p>Assess the results independently against the required evidence.</p></article>
+        <article><span class="num">04</span><h3>Decide</h3><p>Review results, unresolved risks and decisions that require human authority.</p></article>
       </div>
     </div>
   </section>
@@ -193,96 +452,152 @@
   <!-- PRINCIPLES -->
   <section class="content" id="principles">
     <div class="wrap">
-      <div class="section-head">
+      <div class="section-head reveal">
         <div>
           <div class="kicker">03 / Human authority</div>
-          <h2>More agents.<br>Same veto.</h2>
+          <h2>Power scales. Authority stays human.</h2>
         </div>
-        <p>Power scales. Authority stays human. Control and verification are foundations of the management system, not substitutes for it.</p>
+        <p>Control and verification are foundations of the management system, not substitutes for it. Three distinctions the whole design rests on:</p>
       </div>
-      <div class="principles">
-        <article>
-          <h3>Capability <span>≠</span> trust.</h3>
-          <p>Capability alone does not grant permission.</p>
-        </article>
-        <article>
-          <h3>Claim <span>≠</span> proof.</h3>
-          <p>An agent’s report is not proof that the work is correct.</p>
-        </article>
-        <article>
-          <h3>Reputation <span>≠</span> authority.</h3>
-          <p>Past performance does not override human authority.</p>
-        </article>
+      <div class="principles reveal">
+        <article><h3>Capability <span>≠</span> trust.</h3><p>Capability alone does not grant permission.</p></article>
+        <article><h3>Claim <span>≠</span> proof.</h3><p>An agent’s report is not proof that the work is correct.</p></article>
+        <article><h3>Reputation <span>≠</span> authority.</h3><p>Past performance does not override human authority.</p></article>
       </div>
     </div>
   </section>
 
-  <!-- APPLICATION -->
-  <section class="content">
+  <!-- APPLICATIONS -->
+  <section class="content" id="applications">
     <div class="wrap">
-      <div class="section-head">
+      <div class="section-head reveal">
         <div>
           <div class="kicker">04 / Application</div>
-          <h2>Work is not limited<br>to software.</h2>
+          <h2>Work is not limited to software.</h2>
         </div>
         <p>Software engineering is the first application. The system is intended for agent-assisted work wherever tasks, responsibilities, resources and acceptance criteria can be defined.</p>
       </div>
-      <div class="domains">
-        <article>
-          <h3>Software engineering</h3>
-          <p>Implementation, testing, review, documentation and release workflows.</p>
-        </article>
-        <article>
-          <h3>Research</h3>
-          <p>Information gathering, analysis, experimentation and evaluation.</p>
-        </article>
-        <article>
-          <h3>Business operations</h3>
-          <p>Analysis, planning, reporting and coordinated operational workflows.</p>
-        </article>
+      <div class="domains reveal">
+        <article><span class="tag">First application</span><h3>Software engineering</h3><p>Implementation, testing, review, documentation and release workflows.</p></article>
+        <article><span class="tag">Intended</span><h3>Research</h3><p>Information gathering, analysis, experimentation and evaluation.</p></article>
+        <article><span class="tag">Intended</span><h3>Business operations</h3><p>Analysis, planning, reporting and coordinated operational workflows.</p></article>
       </div>
-      <p class="system-note">Illustrative application areas; not a claim of currently available integrations or domain-specific validation.</p>
+      <p class="fine-note">Illustrative application areas; not a claim of currently available integrations or domain-specific validation.</p>
     </div>
   </section>
 
   <!-- STATUS -->
   <section class="content" id="status">
     <div class="wrap">
-      <div class="section-head">
+      <div class="section-head reveal">
         <div>
           <div class="kicker">05 / Development status</div>
           <h2>What exists today.</h2>
         </div>
-        <p>The full Human Minority system is in active development and has not been publicly released. Public evidence and product ambitions are kept separate.</p>
+        <p>The full Human Minority system is in active development and has not been publicly released. Public evidence and product ambitions are kept separate — on this page and everywhere else.</p>
       </div>
-      <div class="release">
-        <article>
-          <div class="kicker">Public · Available now</div>
+      <div class="release reveal">
+        <article class="live">
+          <span class="badge">Public · Available now</span>
           <h3>Human Minority Verifier</h3>
           <p>The source-available verification component. Its public V1 CLI evaluates exact candidate bytes, explicit claims, required checks and bound verifier results.</p>
           <p>It is a selected component of Human Minority, not the complete agent management system.</p>
-          <p class="system-note">Public artifact: Early Source Drop · PolyForm Perimeter 1.0.1</p>
-          <a href="https://github.com/Rud0lfoRRP/Human-Minority-Verifier">Explore the public artifact ↗</a> · <a href="https://rud0lforrp.github.io/Human-Minority-Verifier/">Verifier website ↗</a>
+          <p class="meta">Public artifact: Early Source Drop · PolyForm Perimeter 1.0.1</p>
+          <div class="card-links">
+            <a href="https://github.com/Rud0lfoRRP/Human-Minority-Verifier" target="_blank" rel="noopener">Explore the public artifact ↗</a>
+            <a href="https://rud0lforrp.github.io/Human-Minority-Verifier/" target="_blank" rel="noopener">Verifier website ↗</a>
+          </div>
         </article>
-        <article>
-          <div class="kicker">In development · Not publicly released</div>
+        <article class="dev">
+          <span class="badge grey">In development · Not publicly released</span>
           <h3>Human Minority</h3>
           <p>The wider system for agent management, provider coordination, resource policies, controlled execution, independent verification and human decision-making.</p>
           <p>No general availability, complete security guarantee or release date is claimed here.</p>
-          <a href="https://github.com/Rud0lfoRRP/Human-Minority">Product repository ↗</a>
+          <p class="meta">Built and operated daily by its founder with a team of AI agents.</p>
+          <div class="card-links">
+            <a href="https://github.com/Rud0lfoRRP/Human-Minority" target="_blank" rel="noopener">Product repository ↗</a>
+            <a href="#contact">Ask about progress</a>
+          </div>
         </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOUNDER + CONTACT -->
+  <section class="content" id="contact">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <div>
+          <div class="kicker">06 / Founder &amp; contact</div>
+          <h2>Built by one human. Run with many agents.</h2>
+        </div>
+        <p>Human Minority is not a slide about the future of work. It is being built and operated every day by its founder, directing a team of AI agents under exactly the authority model described above.</p>
+      </div>
+      <div class="contact-grid reveal">
+        <article class="founder">
+          <span class="role">Founder</span>
+          <h3>Yevhenii Venher</h3>
+          <p class="loc">Pardubice, Czech Republic</p>
+          <p>Founder of Human Minority. Designs the system, sets its gates and holds the final decision on every consequential step — merge, release, spend. The agent team executes; the authority stays with the human. That is the product, and it is also how the company runs.</p>
+          <p>Participant in the Google for Startups, AWS for Startups (Kiro Startup Credits) and MongoDB for Startups programs.</p>
+        </article>
+        <article class="contact-card">
+          <h3>Talk to the founder</h3>
+          <p>Investor, partner, or running agents you can no longer fully account for? Write directly — no form, no funnel, no bot. You will reach the person who holds the veto.</p>
+          <div class="email-row">
+            <a class="email-link" href="mailto:yevhenii@humanminority.com">yevhenii@humanminority.com</a>
+            <button class="copy-btn" id="copyEmail" type="button">Copy email</button>
+            <a class="linkedin-link" href="https://www.linkedin.com/in/yevhenii-venher" target="_blank" rel="noopener">LinkedIn ↗</a>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="content" id="faq">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <div>
+          <div class="kicker">07 / Questions</div>
+          <h2>Straight answers.</h2>
+        </div>
+        <p>What Human Minority is, what it is not, and what you can inspect today.</p>
+      </div>
+      <div class="faq reveal">
+        <details>
+          <summary>Is Human Minority available today?</summary>
+          <p>The full system is in active development and has not been publicly released; no release date is claimed. One component is public now: the Human Minority Verifier, a source-available CLI you can inspect and run.</p>
+        </details>
+        <details>
+          <summary>Is this just a code-verification tool?</summary>
+          <p>No. Verification is one foundation of the system, not its definition. Human Minority is the management system around the work: goals, roles, coordination, permissions, budgets, independent verification and human decision — across providers and domains, starting with software engineering.</p>
+        </details>
+        <details>
+          <summary>Does it replace human judgement?</summary>
+          <p>The opposite. It exists so that judgement stays human while execution scales: bounded permissions, evidence-based acceptance and a veto that actually stops dependent work.</p>
+        </details>
+        <details>
+          <summary>Who is it for?</summary>
+          <p>People and teams directing more AI agents than they can personally supervise — where the question is no longer “can an agent do this?” but “who authorised it, who checked it, and who is accountable?”</p>
+        </details>
+        <details>
+          <summary>How do I follow progress or get in touch?</summary>
+          <p>Follow the public repositories on GitHub, connect with the founder on <a href="https://www.linkedin.com/in/yevhenii-venher" target="_blank" rel="noopener" style="color:var(--acid);font-weight:700">LinkedIn</a>, or write directly to yevhenii@humanminority.com. Fundraising materials are ready and shared with interested investors on request.</p>
+        </details>
       </div>
     </div>
   </section>
 
   <!-- CLOSING -->
   <section class="closing">
-    <div class="wrap">
+    <div class="wrap reveal">
       <div class="kicker">Human Minority</div>
-      <h2>Power scales.<br>Authority stays human.</h2>
+      <h2>More agents.<span>Same veto.</span></h2>
       <p>Human ambition. Machine scale.</p>
       <div class="actions">
-        <a class="btn" href="https://github.com/Rud0lfoRRP/Human-Minority">Follow development on GitHub ↗</a>
+        <a class="btn primary" href="mailto:yevhenii@humanminority.com">Contact the founder</a>
+        <a class="btn" href="https://github.com/Rud0lfoRRP/Human-Minority" target="_blank" rel="noopener">Follow development on GitHub ↗</a>
       </div>
     </div>
   </section>
@@ -291,15 +606,98 @@
 
 <footer>
   <div class="wrap">
-    <span>Human Minority · Early development</span>
-    <span class="footer-links">
-      <a href="mailto:yevhenii@humanminority.com">Contact</a> ·
-      <a href="https://github.com/Rud0lfoRRP/Human-Minority">GitHub</a> ·
-      <a href="https://github.com/Rud0lfoRRP/Human-Minority-Verifier">Public verifier</a>
-    </span>
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <a class="brand" href="#top" aria-label="Human Minority — back to top">
+          <span class="brand-mark" aria-hidden="true"><img src="./hm-mark.png" alt=""></span>
+          <span class="brand-name">HUMAN<small>MINORITY</small></span>
+        </a>
+        <p>A system for managing, coordinating, controlling and scaling AI agent work under human authority.</p>
+      </div>
+      <div class="foot-col">
+        <h4>Product</h4>
+        <a href="#system">The system</a>
+        <a href="#model">Operating model</a>
+        <a href="#principles">Principles</a>
+        <a href="#status">Development status</a>
+      </div>
+      <div class="foot-col">
+        <h4>Public work</h4>
+        <a href="https://github.com/Rud0lfoRRP/Human-Minority" target="_blank" rel="noopener">GitHub — Human Minority ↗</a>
+        <a href="https://github.com/Rud0lfoRRP/Human-Minority-Verifier" target="_blank" rel="noopener">GitHub — Verifier ↗</a>
+        <a href="https://rud0lforrp.github.io/Human-Minority-Verifier/" target="_blank" rel="noopener">Verifier website ↗</a>
+      </div>
+      <div class="foot-col">
+        <h4>Company</h4>
+        <a href="mailto:yevhenii@humanminority.com">yevhenii@humanminority.com</a>
+        <a href="https://www.linkedin.com/in/yevhenii-venher" target="_blank" rel="noopener">LinkedIn — Yevhenii Venher ↗</a>
+        <span>Pardubice, Czech Republic</span>
+        <span>Google for Startups · MongoDB for Startups</span>
+        <span>AWS for Startups (Kiro Startup Credits)</span>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 Human Minority · Early development</span>
+      <span>More agents. Same veto.</span>
+    </div>
   </div>
 </footer>
 
-  <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "ef46f22f0b0b4886b07a31eb496aceeb"}'></script><!-- End Cloudflare Web Analytics -->
+<script>
+(function(){
+  // mobile menu
+  var menuBtn=document.getElementById('menuBtn');
+  var navLinks=document.getElementById('navLinks');
+  menuBtn.addEventListener('click',function(){
+    var open=navLinks.classList.toggle('open');
+    menuBtn.setAttribute('aria-expanded',open?'true':'false');
+    menuBtn.textContent=open?'✕':'☰';
+  });
+  navLinks.addEventListener('click',function(e){
+    if(e.target.tagName==='A'){navLinks.classList.remove('open');menuBtn.textContent='☰';menuBtn.setAttribute('aria-expanded','false');}
+  });
+
+  // capability accordion
+  var caps=document.querySelectorAll('.cap');
+  caps.forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var detail=btn.nextElementSibling;
+      var isOpen=detail.classList.contains('open');
+      document.querySelectorAll('.cap-detail.open').forEach(function(d){d.classList.remove('open');});
+      caps.forEach(function(b){b.setAttribute('aria-expanded','false');});
+      if(!isOpen){detail.classList.add('open');btn.setAttribute('aria-expanded','true');}
+    });
+  });
+
+
+  // copy email
+  var copyBtn=document.getElementById('copyEmail');
+  copyBtn.addEventListener('click',function(){
+    var email='yevhenii@humanminority.com';
+    function done(){copyBtn.textContent='Copied ✓';setTimeout(function(){copyBtn.textContent='Copy email';},2200);}
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(email).then(done,function(){fallback();});
+    }else{fallback();}
+    function fallback(){
+      var ta=document.createElement('textarea');ta.value=email;document.body.appendChild(ta);
+      ta.select();try{document.execCommand('copy');done();}catch(e){copyBtn.textContent=email;}
+      document.body.removeChild(ta);
+    }
+  });
+
+  // reveal on scroll
+  if('IntersectionObserver' in window){
+    var io=new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){en.target.classList.add('in');io.unobserve(en.target);}
+      });
+    },{threshold:.12});
+    document.querySelectorAll('.reveal').forEach(function(el){io.observe(el);});
+  }else{
+    document.querySelectorAll('.reveal').forEach(function(el){el.classList.add('in');});
+  }
+})();
+</script>
+<script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "ef46f22f0b0b4886b07a31eb496aceeb"}'></script>
 </body>
 </html>
