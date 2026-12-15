@@ -126,7 +126,7 @@ p{margin:0 0 12px}
 
 /* capabilities */
 .caps{border-top:1px solid var(--line)}
-.cap{display:grid;grid-template-columns:64px 210px 1fr 34px;gap:20px;align-items:baseline;
+.cap{display:grid;grid-template-columns:210px 1fr 34px;gap:20px;align-items:baseline;
   padding:26px 8px;border-bottom:1px solid var(--line);cursor:pointer;background:none;border-left:0;border-right:0;border-top:0;
   width:100%;text-align:left;color:inherit;font:inherit;min-height:44px}
 .cap:hover{background:var(--surface)}
@@ -135,7 +135,7 @@ p{margin:0 0 12px}
 .cap p{color:var(--muted);margin:0;max-width:62ch}
 .cap .arrow{color:var(--faint);font-size:1.15rem;transition:transform .2s,color .2s;justify-self:end}
 .cap[aria-expanded="true"] .arrow{transform:rotate(45deg);color:var(--acid)}
-.cap-detail{display:none;padding:0 8px 28px 92px;color:var(--muted);max-width:78ch}
+.cap-detail{display:none;padding:0 8px 28px 8px;color:var(--muted);max-width:78ch}
 .cap-detail.open{display:block}
 .cap-detail ul{margin:0;padding:0;list-style:none;display:grid;gap:8px}
 .cap-detail li{padding-left:22px;position:relative}
@@ -256,9 +256,9 @@ footer{border-top:1px solid var(--line);background:var(--bg2);padding:44px 0 52p
   .principles,.domains{grid-template-columns:1fr}
   .loop{grid-template-columns:1fr 1fr}
   .agents{grid-template-columns:1fr 1fr}
-  .cap{grid-template-columns:40px 1fr 30px}
-  .cap p{grid-column:2}
-  .cap-detail{padding-left:68px}
+  .cap{grid-template-columns:1fr 30px}
+  .cap p{grid-column:1}
+  .cap-detail{padding-left:8px}
 }
 @media(max-width:720px){
   nav{min-height:72px}
@@ -296,7 +296,7 @@ footer{border-top:1px solid var(--line);background:var(--bg2);padding:44px 0 52p
   .sub{max-width:46em}
   .hero-inner{padding-top:120px}
   section.content{padding:108px 0}
-  .cap{grid-template-columns:72px 270px 1fr 40px}
+  .cap{grid-template-columns:270px 1fr 40px}
   .agents{max-width:1120px}
   .faq{max-width:1000px}
   .closing{padding:130px 0}
@@ -376,37 +376,37 @@ footer{border-top:1px solid var(--line);background:var(--bg2);padding:44px 0 52p
     <div class="wrap">
       <div class="section-head reveal">
         <div>
-          <div class="kicker">01 / The system</div>
+          <div class="kicker">The system</div>
           <h2>From individual agents to a managed workforce.</h2>
         </div>
         <p>More agents do not automatically mean more useful work. Human Minority turns individual capabilities into organised execution: clear responsibilities, coordinated tasks and results that can be evaluated. Tap a capability to see what it covers.</p>
       </div>
       <div class="caps reveal" id="caps">
-        <button class="cap" aria-expanded="false"><span class="num">01</span><h3>Manage</h3><p>Define goals, priorities, roles and responsibilities. Organise work around human objectives.</p><span class="arrow">+</span></button>
+        <button class="cap" aria-expanded="false"><h3>Manage</h3><p>Define goals, priorities, roles and responsibilities. Organise work around human objectives.</p><span class="arrow">+</span></button>
         <div class="cap-detail"><ul>
           <li>Goals and priorities set by the human, not inferred by the agent</li>
           <li>Named roles with explicit responsibilities per agent</li>
           <li>Work organised as a managed team, not a pile of prompts</li>
         </ul></div>
-        <button class="cap" aria-expanded="false"><span class="num">02</span><h3>Coordinate</h3><p>Assign work, manage dependencies and run multi-agent workflows.</p><span class="arrow">+</span></button>
+        <button class="cap" aria-expanded="false"><h3>Coordinate</h3><p>Assign work, manage dependencies and run multi-agent workflows.</p><span class="arrow">+</span></button>
         <div class="cap-detail"><ul>
           <li>Task assignment across providers and models</li>
           <li>Dependencies between agents made explicit</li>
           <li>Parallel work without losing track of who owns what</li>
         </ul></div>
-        <button class="cap" aria-expanded="false"><span class="num">03</span><h3>Control</h3><p>Enforce permissions, execution boundaries, budgets and resource limits.</p><span class="arrow">+</span></button>
+        <button class="cap" aria-expanded="false"><h3>Control</h3><p>Enforce permissions, execution boundaries, budgets and resource limits.</p><span class="arrow">+</span></button>
         <div class="cap-detail"><ul>
           <li>Bounded permissions per role — capability is not permission</li>
           <li>Budgets and resource limits enforced by the system</li>
           <li>A human veto that actually stops dependent work</li>
         </ul></div>
-        <button class="cap" aria-expanded="false"><span class="num">04</span><h3>Verify</h3><p>Separate production from acceptance. Require evidence and independent checks.</p><span class="arrow">+</span></button>
+        <button class="cap" aria-expanded="false"><h3>Verify</h3><p>Separate production from acceptance. Require evidence and independent checks.</p><span class="arrow">+</span></button>
         <div class="cap-detail"><ul>
           <li>The agent that produced the work does not accept it</li>
           <li>Claims checked against evidence, not against the agent’s report</li>
           <li>The public Verifier is one working component of this today</li>
         </ul></div>
-        <button class="cap" aria-expanded="false"><span class="num">05</span><h3>Scale</h3><p>Increase the volume and diversity of work one person can direct.</p><span class="arrow">+</span></button>
+        <button class="cap" aria-expanded="false"><h3>Scale</h3><p>Increase the volume and diversity of work one person can direct.</p><span class="arrow">+</span></button>
         <div class="cap-detail"><ul>
           <li>More agents under the same authority structure</li>
           <li>New domains without rebuilding the control model</li>
@@ -422,7 +422,7 @@ footer{border-top:1px solid var(--line);background:var(--bg2);padding:44px 0 52p
     <div class="wrap">
       <div class="section-head reveal">
         <div>
-          <div class="kicker">02 / Operating model</div>
+          <div class="kicker">Operating model</div>
           <h2>You set the direction. The system organises work.</h2>
         </div>
         <p>Human Minority is designed as the management system for the entire workflow. The human defines goals and authority boundaries. The system organises execution and prepares results for human decision.</p>
@@ -441,10 +441,10 @@ footer{border-top:1px solid var(--line);background:var(--bg2);padding:44px 0 52p
         <figcaption class="model-note" id="model-caption">Conceptual model of the intended system, not a live product interface.</figcaption>
       </figure>
       <div class="loop reveal">
-        <article><span class="num">01</span><h3>Direct</h3><p>Set the outcome, priorities and boundaries.</p></article>
-        <article><span class="num">02</span><h3>Execute</h3><p>Agents work within their assigned responsibilities and resources.</p></article>
-        <article><span class="num">03</span><h3>Verify</h3><p>Assess the results independently against the required evidence.</p></article>
-        <article><span class="num">04</span><h3>Decide</h3><p>Review results, unresolved risks and decisions that require human authority.</p></article>
+        <article><h3>Direct</h3><p>Set the outcome, priorities and boundaries.</p></article>
+        <article><h3>Execute</h3><p>Agents work within their assigned responsibilities and resources.</p></article>
+        <article><h3>Verify</h3><p>Assess the results independently against the required evidence.</p></article>
+        <article><h3>Decide</h3><p>Review results, unresolved risks and decisions that require human authority.</p></article>
       </div>
     </div>
   </section>
@@ -454,7 +454,7 @@ footer{border-top:1px solid var(--line);background:var(--bg2);padding:44px 0 52p
     <div class="wrap">
       <div class="section-head reveal">
         <div>
-          <div class="kicker">03 / Human authority</div>
+          <div class="kicker">Human authority</div>
           <h2>Power scales. Authority stays human.</h2>
         </div>
         <p>Control and verification are foundations of the management system, not substitutes for it. Three distinctions the whole design rests on:</p>
@@ -472,7 +472,7 @@ footer{border-top:1px solid var(--line);background:var(--bg2);padding:44px 0 52p
     <div class="wrap">
       <div class="section-head reveal">
         <div>
-          <div class="kicker">04 / Application</div>
+          <div class="kicker">Application</div>
           <h2>Work is not limited to software.</h2>
         </div>
         <p>Software engineering is the first application. The system is intended for agent-assisted work wherever tasks, responsibilities, resources and acceptance criteria can be defined.</p>
@@ -491,7 +491,7 @@ footer{border-top:1px solid var(--line);background:var(--bg2);padding:44px 0 52p
     <div class="wrap">
       <div class="section-head reveal">
         <div>
-          <div class="kicker">05 / Development status</div>
+          <div class="kicker">Development status</div>
           <h2>What exists today.</h2>
         </div>
         <p>The full Human Minority system is in active development and has not been publicly released. Public evidence and product ambitions are kept separate — on this page and everywhere else.</p>
@@ -528,7 +528,7 @@ footer{border-top:1px solid var(--line);background:var(--bg2);padding:44px 0 52p
     <div class="wrap">
       <div class="section-head reveal">
         <div>
-          <div class="kicker">06 / Founder &amp; contact</div>
+          <div class="kicker">Founder &amp; contact</div>
           <h2>Built by one human. Run with many agents.</h2>
         </div>
         <p>Human Minority is not a slide about the future of work. It is being built and operated every day by its founder, directing a team of AI agents under exactly the authority model described above.</p>
@@ -559,7 +559,7 @@ footer{border-top:1px solid var(--line);background:var(--bg2);padding:44px 0 52p
     <div class="wrap">
       <div class="section-head reveal">
         <div>
-          <div class="kicker">07 / Questions</div>
+          <div class="kicker">Questions</div>
           <h2>Straight answers.</h2>
         </div>
         <p>What Human Minority is, what it is not, and what you can inspect today.</p>
