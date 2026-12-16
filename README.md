@@ -2,7 +2,7 @@
 
 **Human ambition. Machine scale.**
 
-Human Minority is a system for managing, coordinating, controlling and scaling AI agent work under human authority.
+Human Minority multiplies the capabilities of individuals and businesses through teams of AI agents, without surrendering human authority.
 
 Build and operate teams of AI agents across providers and domains. Expand the amount of work one person can direct without losing control over decisions, actions or outcomes.
 
@@ -30,7 +30,7 @@ The following describes the intended full system, currently in active developmen
 **More agents. Same veto.**
 
 - **Capability ≠ trust.** Capability alone does not grant permission.
-- **Claim ≠ proof.** An agent’s report is not proof that the work is correct.
+- **Claim ≠ proof.** An agent's report is not proof that the work is correct.
 - **Reputation ≠ authority.** Past performance does not override human authority.
 
 ## Application
@@ -55,6 +55,8 @@ Public artifact: Early Source Drop · PolyForm Perimeter 1.0.1 (source-available
 
 ## Contact
 
-[Yevhenii Venher — Founder & CEO](mailto:yevhenii@humanminority.com)
+Yevhenii Venher — Founder, Human Minority
 
 Email: [yevhenii@humanminority.com](mailto:yevhenii@humanminority.com)
+
+Pardubice, Czech Republic
